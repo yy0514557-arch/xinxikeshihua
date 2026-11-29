@@ -1,4 +1,6 @@
-# 03｜统计图形分析：RAWGraphs 源码研究
+# 04｜统计图形分析：RAWGraphs 源码研究
+
+> 本目录由原 `03-统计图形分析` 顺延而来。原有研究文档、源码索引、统计图形目录与结论全部保留；本次仅调整编号、目录位置及跨目录导航。
 
 > 研究对象：[rawgraphs/rawgraphs-app](https://github.com/rawgraphs/rawgraphs-app)（RAWGraphs 网页应用源码仓库）。本专题同时追踪其直接依赖的 [rawgraphs-charts](https://github.com/rawgraphs/rawgraphs-charts) 图表实现库与 [rawgraphs-core](https://github.com/rawgraphs/rawgraphs-core) 核心引擎文档。  
 > 研究基准：GitHub 默认分支 `master`；本次检查的 app 源码树 SHA：`48c3b2ee9ff412721a2c99c7bed38e734b3fa534`。源码会持续变化，本文结论对应本次读取的版本。
@@ -33,7 +35,15 @@ RAWGraphs 是一个面向设计师与数据可视化实践者的开放式网页�
 - **设计评价**：对可读性、比较效率、认知负担、适用场景的分析，需结合具体图形与数据，不冒充源码原文。
 - **待核实内容**：源码没有明确说明的统计假设、计算细节或适用边界，单独标注，不凭图名推断。
 
-## 五、上游项目
+## 五、与其他专题的边界
+
+- [01-信息图形数据逻辑](../01-信息图形数据逻辑/README.md)：回答信息按什么关系组织。
+- [02-信息图形类型案例](../02-信息图形类型案例/README.md)：记录市场化表现形式和具体案例。
+- [03-ISOTYPE信息图](../03-ISOTYPE信息图/README.md)：研究图符语言与信息转译，不等同于某一种统计图形。
+- [05-Gestalt格式塔视觉组织规律](../05-Gestalt格式塔视觉组织规律/README.md)：研究视觉知觉如何组织元素。
+- [06-XXX主题信息图形设计](../06-XXX主题信息图形设计/README.md)：在视觉编码阶段调用统计图形方法。
+
+## 六、上游项目
 
 - [RAWGraphs App](https://github.com/rawgraphs/rawgraphs-app)
 - [RAWGraphs Charts](https://github.com/rawgraphs/rawgraphs-charts)
