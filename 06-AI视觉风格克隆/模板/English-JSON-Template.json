@@ -1,0 +1,178 @@
+{
+  "style_id": "",
+  "version": "",
+  "mode": null,
+  "reference": {
+    "source_image": "",
+    "approved_image": "",
+    "source_or_case_id": ""
+  },
+  "narrative_intent": "",
+  "format": {
+    "aspect_ratio": "",
+    "medium": "",
+    "layout": ""
+  },
+  "theme": {
+    "subject": "",
+    "action": "",
+    "setting": "",
+    "text": [],
+    "marks": []
+  },
+  "priority": [],
+  "visual_systems": {
+    "R01": {
+      "name": "Style identity",
+      "level": null,
+      "region": "",
+      "evidence_type": null,
+      "observation": "",
+      "instruction": "",
+      "acceptance": ""
+    },
+    "R02": {
+      "name": "Color",
+      "level": null,
+      "region": "",
+      "evidence_type": null,
+      "observation": "",
+      "instruction": "",
+      "acceptance": ""
+    },
+    "R03": {
+      "name": "Lighting",
+      "level": null,
+      "region": "",
+      "evidence_type": null,
+      "observation": "",
+      "instruction": "",
+      "acceptance": ""
+    },
+    "R04": {
+      "name": "Composition",
+      "level": null,
+      "region": "",
+      "evidence_type": null,
+      "observation": "",
+      "instruction": "",
+      "acceptance": ""
+    },
+    "R05": {
+      "name": "Scale",
+      "level": null,
+      "region": "",
+      "evidence_type": null,
+      "observation": "",
+      "instruction": "",
+      "acceptance": ""
+    },
+    "R06": {
+      "name": "Painting language",
+      "level": null,
+      "region": "",
+      "evidence_type": null,
+      "observation": "",
+      "instruction": "",
+      "acceptance": ""
+    },
+    "R07": {
+      "name": "Edge hierarchy",
+      "level": null,
+      "region": "",
+      "evidence_type": null,
+      "observation": "",
+      "instruction": "",
+      "acceptance": ""
+    },
+    "R08": {
+      "name": "Finish control",
+      "level": null,
+      "region": "",
+      "evidence_type": null,
+      "observation": "",
+      "instruction": "",
+      "acceptance": ""
+    },
+    "R09": {
+      "name": "Information density",
+      "level": null,
+      "region": "",
+      "evidence_type": null,
+      "observation": "",
+      "instruction": "",
+      "acceptance": ""
+    },
+    "R10": {
+      "name": "Materials and texture",
+      "level": null,
+      "region": "",
+      "evidence_type": null,
+      "observation": "",
+      "instruction": "",
+      "acceptance": ""
+    },
+    "R11": {
+      "name": "Subject design",
+      "level": null,
+      "region": "",
+      "evidence_type": null,
+      "observation": "",
+      "instruction": "",
+      "acceptance": ""
+    },
+    "R12": {
+      "name": "Visual anchors",
+      "level": null,
+      "region": "",
+      "evidence_type": null,
+      "observation": "",
+      "instruction": "",
+      "acceptance": ""
+    },
+    "R13": {
+      "name": "Visual tension",
+      "level": null,
+      "region": "",
+      "evidence_type": null,
+      "observation": "",
+      "instruction": "",
+      "acceptance": ""
+    },
+    "R14": {
+      "name": "Typography and layout",
+      "level": null,
+      "region": "",
+      "evidence_type": null,
+      "observation": "",
+      "instruction": "",
+      "acceptance": ""
+    },
+    "R15": {
+      "name": "Marks and emblems",
+      "level": null,
+      "region": "",
+      "evidence_type": null,
+      "observation": "",
+      "instruction": "",
+      "acceptance": ""
+    }
+  },
+  "theme_transfer": {
+    "locked_relationships": [],
+    "replaceable_elements": [],
+    "color_mapping": "",
+    "material_translation": "",
+    "density_relayout": "",
+    "detail_focus": ""
+  },
+  "data_and_encoding": {
+    "data_source": "",
+    "statistical_definition": "",
+    "scale": "",
+    "legend_mapping": "",
+    "critical_text": []
+  },
+  "exclusions": [],
+  "validation": []
+}

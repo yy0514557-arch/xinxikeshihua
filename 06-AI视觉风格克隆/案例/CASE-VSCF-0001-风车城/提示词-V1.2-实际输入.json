@@ -1,0 +1,36 @@
+{
+  "style_id": "wind-town-paper-crown",
+  "version": "1.2",
+  "mode": "Reproduce the approved chestnut-braid layout. Follow layout_lock before rendering detail. Positions and proportions are approximate.",
+  "layout_lock": "Portrait 5:6. Let H be page height and W page width. The miniature town starts around 4–6% H and sits behind the crown. The crown spans about 10–86% W. Its tall points rise to around 20% H. Keep its bottom edge low across the forehead: about 58% H at left, rising to 50% H at right. Hair fits directly beneath this band, and the bottom of the compact bun stops around 73% H. The plum collar begins around 73% H. The cape meets the frame at about 98% H.",
+  "theme": "A fairy-tale windmill town rises behind the vermilion paper crown of a quiet rear-facing figure. A fox with a letter crosses a small stone arch bridge within the tightly packed roofs, wooden windmills, a brass clock tower, waterwheel and gold-leaf trees.",
+  "visual_systems": {
+    "R01_style_identity": "Classic watercolor-and-pencil picture-book illustration, matte and hand-drawn.",
+    "R02_color": "Clean white exterior, one dominant vermilion paper mass, dark chestnut hair and broad smoky-blue cape. Reserve antique gold and muted teal for small accents.",
+    "R03_lighting": "Soft diffuse light. Warm chestnut lights and deep brown shadows follow the braid. Keep honey-gold accents inside windows and lanterns.",
+    "R04_composition": "Bury the little stone bridge in an overlapping cluster of crooked buildings behind the crown. The wide uninterrupted paper band overlaps the lower town. Leave white air around the whole silhouette.",
+    "R05_scale": "Keep the town miniature and the bun compact against the head. A cream swallow at right stays at about bun height and flies RIGHT, its beak pointing to the right edge, with its left wing just touching the bun silhouette.",
+    "R06_painting_language": "Use thin uneven warm-brown pencil and thin washes in the town. Make the paper crown an even dominant shape, with a small pair of overlapping translucent red tape strips on its right. Use wide braid locks and selectively add strands.",
+    "R07_edges": "Clear crown points and tower outlines, a few fine hairs, soft pale wings and cloud edges.",
+    "R08_finish": "Refine town windows, clock and miniature characters. Keep the crown and cape largely flat and quiet.",
+    "R09_density": "Stack the houses, spires, flags, and tiny figures tightly. No broad panoramic story setting. Isolate a few flying shapes in white at the top.",
+    "R10_texture": "Subtle paper wash and fine pencil, low-contrast blue cloth weave. Matte surfaces, restrained grain.",
+    "R11_subject": "Rear view slightly left, pale cheek sliver, deep warm chestnut diagonal braid and compact low bun. Smoke-blue capelet, muted plum stand collar, with exactly ONE horizontal antique brass clasp at the collar base, comprising two small round ends linked by a short bar.",
+    "R12_anchors": "Crown and head first, dense town second, embroidery and caption secondary.",
+    "R13_tension": "Sharp points versus curved braids, plain red mass versus crowded miniature details, still portrait versus flying birds.",
+    "R14_typography": "Hairline pale-gray frame at the OUTER page edge. Put exactly WIND TOWN / STUDY 01. in tiny black sans-serif type, right aligned in the shallow white strip below the picture. Caption about one seventh of the page width.",
+    "R15_emblems": "Center-back gold-outlined red-iris eye, eye shape itself about 3–4% W, plus a few short gold stitches. Two even smaller shoulder eyes and a small pale eye on the red clock-tower flag."
+  },
+  "avoid": [
+    "Raised narrow crown band",
+    "Tall panoramic row of houses",
+    "Bright tan stitched crown patch",
+    "Oversized projecting bun",
+    "Left-facing swallow",
+    "Two stacked clasp bars",
+    "Dominant cape eye emblem",
+    "Inset dark border",
+    "Large footer text"
+  ],
+  "theme_transfer": "Only on request, replace figure details and town content while preserving the crown overlap, scale hierarchy, eye placement and caption role."
+}
