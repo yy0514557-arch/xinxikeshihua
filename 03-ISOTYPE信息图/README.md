@@ -23,7 +23,8 @@ ISOTYPE（International System of Typographic Picture Education，国际图像�
 - [02-信息图形类型案例](../02-信息图形类型案例/README.md)：案例可关联一个或多个市场表现形式；ISOTYPE 不加入17种标签。
 - [04-统计图形分析](../04-统计图形分析/README.md)：研究统计图形与数据结构；象形符号图可与 ISOTYPE 方法关联，但 ISOTYPE 不等于某一种统计图形。
 - [05-Gestalt格式塔视觉组织规律](../05-Gestalt格式塔视觉组织规律/README.md)：提供视觉分组与知觉组织的分析视角。
-- [07-XXX主题信息图形设计](../07-XXX主题信息图形设计/README.md)：在视觉编码阶段按需要调用 ISOTYPE 方法。
+- [07-信息图形设计链路](../07-信息图形设计链路/01-跨系统配合链路.md)：规定 ISOTYPE 方法在跨系统设计流程中的调用位置。
+- [11-XXX主题信息图形设计](../11-XXX主题信息图形设计/README.md)：在视觉编码阶段按需要调用 ISOTYPE 方法。
 
 ## 研究与归档原则
 
@@ -37,7 +38,6 @@ ISOTYPE（International System of Typographic Picture Education，国际图像�
 ## 当前状态
 
 本目录完成基础结构与理论框架建设。真实案例需逐件核验后再建立 CASE 档案；原有02中的 ISOTYPE 标签说明已作为原文存档，原有案例与分析空目录占位文件也已迁入本专项对应位置。
-
 
 ---
 
