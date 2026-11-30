@@ -164,7 +164,40 @@
     "color_mapping": "",
     "material_translation": "",
     "density_relayout": "",
-    "detail_focus": ""
+    "detail_focus": "",
+    "lock_strength": "balanced_clone",
+    "lock_strength_options": [
+      "strict_reproduction",
+      "balanced_clone",
+      "cross_domain_transfer"
+    ],
+    "four_step_adaptive_translation": {
+      "color_projection": {
+        "target_colors": "",
+        "source_palette_constraints": "",
+        "mapping_result": "",
+        "acceptance": ""
+      },
+      "material_translation": {
+        "new_subject_material": "",
+        "source_medium_language": "",
+        "translation_result": "",
+        "acceptance": ""
+      },
+      "density_and_format_relayout": {
+        "original_density_relationship": "",
+        "target_format": "",
+        "relayout_plan": "",
+        "acceptance": ""
+      },
+      "detail_focus_transfer": {
+        "target_category": "",
+        "focus_regions": "",
+        "R08_finish_control": "",
+        "R12_visual_anchor_adjustment": "",
+        "acceptance": ""
+      }
+    }
   },
   "data_and_encoding": {
     "data_source": "",
