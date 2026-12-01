@@ -42,3 +42,6 @@ ISOTYPE（International System of Typographic Picture Education，国际图像�
 ---
 
 统一文档版本、证据等级、案例归档和理论回写规则见[知识库维护与证据标准](../00-知识库维护与证据标准.md)。
+
+
+- [ISOTYPE 概念与方法（参考仓库原版）](./00-ISOTYPE概念与方法-参考仓库原版.md)：保留参考仓库原有概念、分类边界、方法原则、数据结构、审查清单与实践流程。
