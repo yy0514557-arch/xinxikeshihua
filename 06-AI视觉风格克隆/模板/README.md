@@ -1,6 +1,6 @@
 # VSCF 15 提示词母版
 
-用一份风格档案制作中英文 JSON 与两种文本提示词。先从你常用的语言开始填写，再按 R01–R15 转写到另一版。[中文 JSON](中文JSON母版.json) · [English JSON](English-JSON-Template.json)
+用一份风格档案制作中英文 JSON 与两种文本提示词。先从你常用的语言开始填写，再按 R01–R15 转写到另一版。参考库 13+N 与 VSCF 的字段编号映射见[系统规则](../01-风格克隆系统.md)及[字段词典](../04-字段参数词典.md)。R16+ 按需启用，不能覆盖或重编号 R01–R15。[中文 JSON](中文JSON母版.json) · [English JSON](English-JSON-Template.json)
 
 ## 字段填写
 

@@ -158,6 +158,25 @@
       "acceptance": ""
     }
   },
+  "extension_fields": {
+    "R16": {
+      "name": "Graphic symbol geometry constraints",
+      "level": null,
+      "applicability": "",
+      "observation": "",
+      "instruction": "",
+      "acceptance": ""
+    },
+    "R17": {
+      "name": "Negative drift-prevention constraints",
+      "level": null,
+      "applicability": "",
+      "observation": "",
+      "instruction": "",
+      "acceptance": ""
+    },
+    "R18_plus": []
+  },
   "theme_transfer": {
     "locked_relationships": [],
     "replaceable_elements": [],
