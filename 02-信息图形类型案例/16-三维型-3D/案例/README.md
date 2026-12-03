@@ -23,4 +23,4 @@
 - [全库案例索引](../../案例索引.md)
 - [知识回写规范](../../案例录入与知识回写规范.md)
 - PDF 标签来源：第 84 页
-- 当前实际入仓的图像案例：**0**
+- 当前实际入仓的案例分析：**1**（[16-CASE-0001｜Visualizing the Biomass of Life](./CASE-0001-Visualizing-the-Biomass-of-Life/00-案例概览与原图来源.md)；原图待补传）
