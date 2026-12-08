@@ -1,6 +1,6 @@
 ﻿record_id,section_name,entity_type,entity_name,attribute_name,value_text,numeric_value,unit,evidence_level,source_region
 CJ-VOICE-001,声腔简介,声腔类别,高腔,类别名称,高腔,,,图面直接转录,声腔简介模块
-CJ-VOICE-002,声腔简介,昆腔,声腔类别,昆腔,类别名称,昆腔,,,图面直接转录,声腔简介模块
+CJ-VOICE-002,声腔简介,声腔类别,昆腔,类别名称,昆腔,,,图面直接转录,声腔简介模块
 CJ-VOICE-003,声腔简介,声腔类别,灯戏,类别名称,灯戏,,,图面直接转录,声腔简介模块
 CJ-VOICE-004,声腔简介,声腔类别,胡琴,类别名称,胡琴,,,图面直接转录,声腔简介模块
 CJ-VOICE-005,声腔简介,声腔类别,弹戏,类别名称,弹戏,,,图面直接转录,声腔简介模块
