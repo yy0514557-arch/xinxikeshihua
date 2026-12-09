@@ -11,7 +11,7 @@ permissions:
 
 jobs:
   archive-image:
-    if: github.event.head_commit.message == 'Temporary: archive CASE-0001 source image'
+    if: startsWith(github.event.head_commit.message, 'Temporary') && contains(github.event.head_commit.message, 'CASE-0001')
     runs-on: ubuntu-latest
     steps:
       - name: Check out repository
