@@ -1,0 +1,4 @@
+"metric_id","event_id","year","metric_name","value","unit","qualifier","source_text","verification_status","notes"
+"M001","E005","1900年代分区（事件年份未标）","reuse_count_before_replacement","20","次","up to","reused up to 20 times before being replaced","图面明确转录；非外部核验","数值与单位分列；该值是文字陈述，不构成图形编码。"
+"M002","E006","1950","patents_received","8","项专利","receives","receives 8 patents for disposable syringes","图面明确转录；非外部核验","数值与单位分列；该值是文字陈述，不构成图形编码。"
+"M003","E011","2001","syringe_reuse_count","","次","待核实；不录入确定值","where syringes are reused up to [数值不录入]","用户确认待核实","遵从用户第三步最终决定；不以100或200填入，不参与计算。"
