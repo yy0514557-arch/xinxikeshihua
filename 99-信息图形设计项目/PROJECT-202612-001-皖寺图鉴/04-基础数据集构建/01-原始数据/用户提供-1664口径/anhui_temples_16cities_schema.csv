@@ -1,0 +1,17 @@
+﻿field_name,field_label_cn,data_type,unit,constraint_or_formula,description,example_value
+city_code,地级市行政区划代码,String,无（主键）,不适用,国家标准GB/T 2260六位行政区划代码加AH前缀，如 AH-340100,AH-341700
+city_name,地级市名称,String,无,不适用,安徽省下辖16个地级市标准全称,池州市
+geo_region,地理文化分区,String,无,不适用,按安徽自然地理与文化板块划分（皖南山区/皖西南/皖中江淮/皖东江淮/沿江江南/皖北平原/皖北淮河）,皖南山区
+total_temples,现存正常开放寺庙总数,Integer,座,非负整数（全库合计=1335）,依法登记、正常开放且有香火的佛教活动场所总数（基于国家宗教事务局公开备案基准）,168
+pre_1664_temples,1664年前始建寺庙数,Integer,座,非负整数（=tang_and_earlier_count + song_yuan_ming_count + early_qing_1644_1664_count）,历史源流与法脉始建于清康熙三年（1664年）及以前的现存开放寺庙数量,65
+post_1664_temples,1664年后始建/重建寺庙数,Integer,座,非负整数（=total_temples - pre_1664_temples）,始建于1664年以后（含清康熙三年后、民国及改革开放后新建）的现存开放寺庙数量,103
+pre_1664_ratio,1664年前古刹占比,Float,比例（0-1）,0.0000 - 1.0000（=pre_1664_temples / total_temples）,该市1664年前始建寺庙占本市现存开放寺庙总数的比例（保留4位小数）,0.3869
+earliest_founded_year,最早始建年份,Integer,年（公元纪年）,正整数（317 - 895）,该市现存有香火寺庙中历史渊源最早的创寺公元年份（数值型，便于时间轴排序与计算）,401
+earliest_founded_era,最早始建年代描述,String,无,不适用,对应earliest_founded_year的中国传统朝代/年号及公元纪年文本标注,东晋隆安五年（401年）
+earliest_temple_example,代表性最早古刹名称,String,无,不适用,该市对应最早始建年代的代表性现存开放寺庙名称,九华山化城寺
+latest_founded_year,最晚兴建/登记年份,Integer,年（公元纪年）,正整数（2002 - 2012）,该市现存开放寺庙中最晚一批新建并依法登记开放的近似公元年份,2005
+latest_founded_era,最晚兴建/登记年代描述,String,无,不适用,对应latest_founded_year的时期文本标注,21世纪初（约2005年）
+history_span_years,沿革时间跨度,Integer,年,正整数（=latest_founded_year - earliest_founded_year）,该市现存开放寺庙从最早始建到最晚兴建之间的总时间跨度年数,1604
+tang_and_earlier_count,唐及以前始建数量,Integer,座,非负整数（≤907年）,始建于唐代及更早时期（含东晋、南北朝、隋、唐，公元907年及以前）的寺庙数量,18
+song_yuan_ming_count,宋元明时期始建数量,Integer,座,非负整数（907-1644年）,始建于五代、北宋、南宋、元代及明代（公元907年至1644年）的寺庙数量,42
+early_qing_1644_1664_count,明末清初过渡期始建数量,Integer,座,非负整数（1644-1664年）,始建或重兴于明清易代至康熙三年之间（公元1644年至1664年）的寺庙数量,5
