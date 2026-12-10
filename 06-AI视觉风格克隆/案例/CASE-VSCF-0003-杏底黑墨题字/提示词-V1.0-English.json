@@ -1,0 +1,261 @@
+{
+  "style_id": "apricot-black-brush-title",
+  "version": "1.0",
+  "mode": "transfer",
+  "reference": {
+    "source_image": "Apricot-and-black crop reading 大國之美　紫禁盛世",
+    "approved_image": "The second same-title specimen approved by the user",
+    "source_or_case_id": "Apricot black-ink brush lettering"
+  },
+  "narrative_intent": "Write new Traditional Chinese titles with the same brushwork and layout",
+  "format": {
+    "aspect_ratio": "Approximately 3:1 landscape",
+    "medium": "Flat black brush lettering on a pale warm apricot ground",
+    "layout": "One left-to-right row per pair of four-character phrases. The text list determines the row count."
+  },
+  "theme": {
+    "subject": "Traditional Chinese title lettering",
+    "action": "Write the supplied characters in their exact forms and order",
+    "setting": "Lettering-only specimen",
+    "text": [
+      [
+        "山河入畫",
+        "萬象生輝"
+      ],
+      [
+        "長風入海",
+        "千帆競渡"
+      ],
+      [
+        "雲開見月",
+        "山靜水長"
+      ]
+    ],
+    "marks": []
+  },
+  "priority": [
+    "R14",
+    "R06",
+    "R04",
+    "R02",
+    "R07"
+  ],
+  "visual_systems": {
+    "R01": {
+      "name": "Style identity",
+      "level": "locked",
+      "region": "Whole canvas",
+      "evidence_type": "observation",
+      "observation": "Large handwritten black characters on a flat apricot ground",
+      "instruction": "Use readable, regular-script-like structures with expressive pressure variation",
+      "acceptance": "Legible at thumbnail size, with clear pressure shifts up close"
+    },
+    "R02": {
+      "name": "Color",
+      "level": "locked",
+      "region": "Ground and strokes",
+      "evidence_type": "measurement",
+      "observation": "Typical ground pixels are about #FDDDB6 in the corrected same-title specimen and #FDE0BE in the new-text sheet",
+      "instruction": "Use pale warm apricot for the dominant ground and near-black for lettering. Ink covers approximately 5% to 15% of the canvas, depending on row count",
+      "acceptance": "Clean apricot ground with strong value contrast"
+    },
+    "R03": {
+      "name": "Lighting",
+      "level": "locked",
+      "region": "Whole canvas",
+      "evidence_type": "observation",
+      "observation": "Ink-to-ground contrast separates the forms",
+      "instruction": "Render both the ground and the lettering with even, flat illumination",
+      "acceptance": "The image reads as flat, with dark values concentrated in the glyphs"
+    },
+    "R04": {
+      "name": "Composition",
+      "level": "locked",
+      "region": "Rows and central gap",
+      "evidence_type": "measurement",
+      "observation": "The central gap spans approximately 14% to 17% of canvas width in the corrected same-title specimen and the three-row sheet",
+      "instruction": "Arrange four characters on either side of a gap spanning about 14% to 17% of the canvas width. Align the gap across rows. Center a single row vertically",
+      "acceptance": "Each row reads as one title with two distinct phrases"
+    },
+    "R05": {
+      "name": "Scale",
+      "level": "preferred",
+      "region": "Glyphs and rows",
+      "evidence_type": "measurement",
+      "observation": "The single ink row in the corrected same-title specimen is approximately 29% of canvas height",
+      "instruction": "Use an ink height of roughly one quarter to three tenths of canvas height per row. Vary individual glyph width and height slightly by structure",
+      "acceptance": "Rows share one visual size and characters retain natural silhouettes"
+    },
+    "R06": {
+      "name": "Painting language",
+      "level": "locked",
+      "region": "Heavy horizontals, turns, falling strokes and terminals",
+      "evidence_type": "observation",
+      "observation": "Loaded passages are full, lifted tips are fine, and falling strokes spread into wedges",
+      "instruction": "Use brisk entries, controlled pressure at turns, and lifted exits. Alternate long left-falling strokes, fine hooks, and full right-falling wedges. Place weight variation where the brush presses and lifts",
+      "acceptance": "Broad masses, narrow transitions and pointed tips coexist within glyphs, with directional momentum in extended strokes"
+    },
+    "R07": {
+      "name": "Edge hierarchy",
+      "level": "locked",
+      "region": "Entries, corners and lifted ends",
+      "evidence_type": "observation",
+      "observation": "Crisp silhouettes with slight local irregularity",
+      "instruction": "Keep silhouettes crisp, round heavy turns slightly, sharpen fine tips, and retain small irregularities in selected ink edges",
+      "acceptance": "Edges feel hand-drawn and transitions between thick and fine passages read clearly"
+    },
+    "R08": {
+      "name": "Finish control",
+      "level": "locked",
+      "region": "Joins and counters in complex characters",
+      "evidence_type": "observation",
+      "observation": "Heavy strokes remain full and fine internal strokes remain distinct",
+      "instruction": "Resolve components, turns and counters before refining ink edges",
+      "acceptance": "Complex glyphs retain complete, readable components"
+    },
+    "R09": {
+      "name": "Information density",
+      "level": "locked",
+      "region": "Within glyphs and between glyphs and groups",
+      "evidence_type": "observation",
+      "observation": "Simple glyphs are open, complex glyphs are denser, and the group gap is substantially wider than letter spacing",
+      "instruction": "Tighten fine strokes within complex glyphs, let primary strokes in simple glyphs open outward, and vary spacing slightly with glyph widths",
+      "acceptance": "Internal openings remain visible and the group pause is clear"
+    },
+    "R10": {
+      "name": "Materials and texture",
+      "level": "preferred",
+      "region": "Ground and ink boundaries",
+      "evidence_type": "observation",
+      "observation": "Quiet ground and largely opaque ink",
+      "instruction": "Keep surface texture barely visible and express the material with saturated ink and clear boundaries",
+      "acceptance": "Glyph structure and movement read first at normal size"
+    },
+    "R11": {
+      "name": "Subject design",
+      "level": "locked",
+      "region": "Every character",
+      "evidence_type": "observation",
+      "observation": "The lettering is the sole subject",
+      "instruction": "Render the entire text list, placing each character in its specified position",
+      "acceptance": "Check the order, components and count row by row"
+    },
+    "R12": {
+      "name": "Visual anchors",
+      "level": "preferred",
+      "region": "Dominant and extended strokes",
+      "evidence_type": "observation",
+      "observation": "Broad right-falling strokes, long horizontals and diagonals guide the eye",
+      "instruction": "Give a structurally open character in each group a naturally extended primary stroke and keep dense internal strokes controlled",
+      "acceptance": "Each group has rhythm while staying at one visual size"
+    },
+    "R13": {
+      "name": "Visual tension",
+      "level": "locked",
+      "region": "Glyph centers, terminals and central gap",
+      "evidence_type": "observation",
+      "observation": "Compact centers contrast with open extensions and a clear pause between groups",
+      "instruction": "Allow slight shifts in glyph centers and small individual tilts along a nearly horizontal line",
+      "acceptance": "Individual glyphs feel active and rows stay settled"
+    },
+    "R14": {
+      "name": "Typography and layout",
+      "level": "locked",
+      "region": "All lettering",
+      "evidence_type": "observation",
+      "observation": "Square-ish structures, naturally varied widths and a nearly horizontal alignment",
+      "instruction": "Write every supplied Traditional Chinese character exactly. Use one visual size, vary stroke weight through brush pressure, preserve counters and separate phrases with blank space",
+      "acceptance": "Eight characters per row, four per phrase. Verify every character and its traditional components"
+    },
+    "R15": {
+      "name": "Marks and emblems",
+      "level": "locked",
+      "region": "Ground, corners and group gap",
+      "evidence_type": "observation",
+      "observation": "The approved crop is a lettering-only specimen",
+      "instruction": "Keep the marks list empty and leave the corners and central gap as bare apricot ground",
+      "acceptance": "Only the supplied lettering and apricot ground are visible"
+    }
+  },
+  "extension_fields": {
+    "R17": {
+      "name": "Negative drift-prevention constraints",
+      "level": "locked",
+      "applicability": "All text substitutions",
+      "observation": "Similarity depends on correct character structure and convincing brush pressure",
+      "instruction": "Exclude simplified substitutions, added or missing strokes, altered reading order, uniform heavy strokes, geometric type, excessive dry-brush gaps, outlines and ornaments",
+      "acceptance": "Check character structure first, then brushwork and layout"
+    }
+  },
+  "theme_transfer": {
+    "lock_strength": "strict_reproduction",
+    "locked_relationships": [
+      "Brush pressure and terminals",
+      "Flat black ink on pale warm apricot",
+      "Horizontal four-plus-four layout",
+      "Single lettering size",
+      "Lettering-only surface"
+    ],
+    "replaceable_elements": [
+      "Title wording",
+      "Row count determined by the text list",
+      "Small width and center adjustments by character structure"
+    ],
+    "four_step_adaptive_translation": {
+      "color_projection": {
+        "target_colors": "New lettering and ground",
+        "source_palette_constraints": "Black ink on pale warm apricot",
+        "mapping_result": "All new characters use near-black ink",
+        "acceptance": "Ground dominates and lettering retains strong value contrast"
+      },
+      "material_translation": {
+        "new_subject_material": "Strokes of the new characters",
+        "source_medium_language": "Opaque ink with crisp edges",
+        "translation_result": "Draw the strokes by hand according to each new character structure",
+        "acceptance": "Lifts, presses, turns and exits remain visible, with barely perceptible ground texture"
+      },
+      "density_and_format_relayout": {
+        "original_density_relationship": "Open counters, slightly varied character spacing and a broad group gap",
+        "target_format": "Approximately 3:1 landscape",
+        "relayout_plan": "One row per pair of four-character phrases, a shared central gap and vertical centering for a single row",
+        "acceptance": "Central gap is about 14% to 17% of canvas width and all rows share one visual size"
+      },
+      "detail_focus_transfer": {
+        "target_category": "Traditional Chinese title lettering",
+        "focus_regions": "Complex components, long falling strokes, turns and fine hooks",
+        "R08_finish_control": "Prioritize components and counters in complex glyphs",
+        "R12_visual_anchor_adjustment": "Let a naturally extended primary stroke lead the movement",
+        "acceptance": "Every character is verifiable and stroke weight and density have rhythm"
+      }
+    }
+  },
+  "data_and_encoding": {},
+  "exclusions": [
+    "Misspelled characters",
+    "Variant substitutions",
+    "Invented glyphs",
+    "Extra lettering or punctuation",
+    "Typeset shapes",
+    "Uniform thick round strokes",
+    "Heavy dry-brush streaks",
+    "Cast shadows",
+    "Embossing",
+    "Illustration",
+    "Frame",
+    "Seal",
+    "Signature",
+    "Watermark"
+  ],
+  "validation": [
+    {
+      "condition": "New text with the approved image supplied",
+      "result": "pass",
+      "record": "The three-row specimen was generated with the approved style reference"
+    },
+    {
+      "condition": "Generation with this exact template, with or without the image",
+      "result": "unverified",
+      "record": "This template was developed from the image-guided generation instructions"
+    }
+  ]
+}
