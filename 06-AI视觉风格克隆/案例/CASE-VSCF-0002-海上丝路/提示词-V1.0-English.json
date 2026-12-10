@@ -1,0 +1,183 @@
+{
+  "style_id": "maritime-silk-road-gongbi-scroll",
+  "version": "1.0",
+  "case_id": "CASE-VSCF-0002",
+  "lock_strength": "balanced_clone",
+  "execution_mode": "Reproduce the selected sample or transfer its style to a new subject. Choose exactly one preset.",
+  "default_theme": "百货云集",
+  "reference": {
+    "style_reference": [
+      "STYLE-01 灯火长明",
+      "STYLE-02 大国之美"
+    ],
+    "layout_reference": "Corresponding SAMPLE-01 through SAMPLE-03, identified in the case README"
+  },
+  "narrative_intent": "Read title and main scene first, then follow shore and clouds to trade, sails, and cargo.",
+  "output_specification": {
+    "aspect_ratio": "Horizontal approximately 2.23:1",
+    "layout": "Upright full-bleed scroll without a border, with apricot sky and lettering in approximately the upper third."
+  },
+  "priority": [
+    "R04",
+    "R02",
+    "R06",
+    "R14",
+    "R15"
+  ],
+  "theme_presets": {
+    "百货云集": {
+      "title": [
+        "海上丝路",
+        "百货云集"
+      ],
+      "left": "Textile stalls, patterned silks, customers and baskets of wares",
+      "middle": "Merchants check ledgers and scales before a vermilion-and-gold warehouse. A large blue vessel with gold flowers sits slightly left of center.",
+      "right": "Wooden wharf, stacked cargo, a small moored boat, and open blue water",
+      "primary_focus": "Trading table, ledger and scales against the warehouse backdrop"
+    },
+    "万舶启航": {
+      "title": [
+        "海上丝路",
+        "万舶启航"
+      ],
+      "left": "Workers count porcelain, bales and crates, and load them from the pier.",
+      "middle": "A modest vermilion-and-gold port gate at center-left and a large departing junk with ochre sails and red flags at center-right",
+      "right": "Open deep blue-green water, distant sails and a small coastal watchtower",
+      "primary_focus": "The large departing ship and its movement, with the gate secondary"
+    },
+    "归帆满港": {
+      "title": [
+        "海上丝路",
+        "归帆满港"
+      ],
+      "left": "Cliffside lookout pavilion, beacon and people watching the water",
+      "middle": "Curving harbor, low gate and staggered returning sails across open water",
+      "right": "A nearer junk, wooden pier and group welcoming travelers",
+      "primary_focus": "The welcoming gesture at lower right, reached by following the distant sails"
+    }
+  },
+  "visual_systems": {
+    "R01": {
+      "name": "style_identity",
+      "observation": "Architectural ornament, clothing and landscape share a gongbi-like line-and-color treatment.",
+      "instruction": "Use fine contours, matte color masses, and selective washes within shallow decorative depth.",
+      "acceptance": "The image reads as a continuous painted handscroll with distinct roles for line and color."
+    },
+    "R02": {
+      "name": "color",
+      "observation": "Apricot and cream form broad pale areas, cool blues and olive carry the lower field, and vermilion and ochre-gold are local accents.",
+      "instruction": "Use apricot sky and mineral blue-green landscape. Localize vermilion and ochre-gold and reserve hairline gold for ridges, waves, and ornament.",
+      "acceptance": "The pale warm sky, cool landscape, and warm accents remain distinct."
+    },
+    "R03": {
+      "name": "lighting",
+      "observation": "Buildings, figures and boats share soft daylight and shallow painted modeling.",
+      "instruction": "Use diffuse daylight and thin washes. Accentuate sails, pale clouds, and white railings selectively.",
+      "acceptance": "Bright planes are coherent without strong glare."
+    },
+    "R04": {
+      "name": "composition",
+      "observation": "The two title groups occupy the sky. Shores, waves and broken cloud clusters link the scenes below.",
+      "instruction": "Keep the upper area sparse. Use the selected preset below. Overlap buildings, water and piers, leaving breaks in the clouds that reveal rocks, shore or water.",
+      "acceptance": "The three scenes read laterally without crowding the title."
+    },
+    "R05": {
+      "name": "scale",
+      "observation": "Nearby cargo, people and ships contrast with small distant sails and buildings.",
+      "instruction": "Use one dominant mass, readable gestures, and progressively smaller distant ships and buildings. Scale the warehouse or ship to the story.",
+      "acceptance": "Spatial hierarchy is clear without the architecture dominating the story."
+    },
+    "R06": {
+      "name": "painting_language",
+      "observation": "Tiles, rigging, folds and ceramics use fine lines, while landscape uses broad fills with gold curves.",
+      "instruction": "Block in light warm, ultramarine, and vermilion-ochre areas. Add fine warm-brown drawing, gold ridge and wave lines, and selective textile and ceramic details.",
+      "acceptance": "Contour, flat fill, wash, and fine gold accents play distinct roles."
+    },
+    "R07": {
+      "name": "edge_hierarchy",
+      "observation": "Near ship edges and railings are clearer than pale clouds and remote hills.",
+      "instruction": "Use crisp foreground edges, fine middle-ground lines, subdued distant contrast, and soft washes inside thin cloud outlines.",
+      "acceptance": "Foreground and distance remain distinguishable, with distant outlines subordinate."
+    },
+    "R08": {
+      "name": "finish_control",
+      "observation": "Key props and gestures are refined, with simplified distant forms.",
+      "instruction": "Refine ledgers and scales, rigging, or the welcoming gesture according to theme. Broadly paint sky, water and distant shores.",
+      "acceptance": "The main action reads and remote details remain selective."
+    },
+    "R09": {
+      "name": "information_density",
+      "observation": "Textiles, ceramics, warehouse or deck details form clusters surrounded by quieter sky and water.",
+      "instruction": "Place detail at two or three nodes with open water, shore or cloud gaps between them.",
+      "acceptance": "Dense and sparse passages alternate, without a uniformly decorated bottom edge."
+    },
+    "R10": {
+      "name": "material_texture",
+      "observation": "Paper grain is subtle. Curvature, pattern and line quality separate porcelain, canvas, wood, and silk.",
+      "instruction": "Use subtle grain and low-contrast washes. Give porcelain curved outlines, sails structural lines, wood broken strokes and textiles localized motifs.",
+      "acceptance": "Materials read clearly and grain stays subordinate."
+    },
+    "R11": {
+      "name": "subject_design",
+      "observation": "Gestures and cargo objects convey the harbor narrative.",
+      "instruction": "Show checking ledgers and weighing cargo, loading and departure, or welcoming returning travelers. Use historically inspired dress, flags, rigging and objects.",
+      "acceptance": "The action identifies the market, departure, or return scene."
+    },
+    "R12": {
+      "name": "visual_anchors",
+      "observation": "The calligraphy introduces the scroll, one scene holds attention, and details create pauses.",
+      "instruction": "Choose one principal scene: the trading table, the departing ship, or the welcome at the pier.",
+      "acceptance": "The title and main scene are clear, with gold and other sails remaining subordinate."
+    },
+    "R13": {
+      "name": "visual_tension",
+      "observation": "Pale sky contrasts with deep sea, still buildings with moving sails, and clustered cargo with open water.",
+      "instruction": "Preserve the broad warm-light and cool-dark balance. Counter the horizontal layout with diagonal sails, birds and waves.",
+      "acceptance": "The scroll stays grounded and conveys wind, water and activity."
+    },
+    "R14": {
+      "name": "typography_and_layout",
+      "observation": "Two black four-character groups share a baseline. A tiny caption sits near the bottom center.",
+      "instruction": "Set 海上丝路 at left and the exact preset subtitle at right in expressive black Chinese brush lettering. Set only 临习 with two fine flanking flourishes near bottom center.",
+      "acceptance": "The eight headline characters are upright, exact, and clearly larger than the caption."
+    },
+    "R15": {
+      "name": "marks_and_emblems",
+      "observation": "A small vermilion square seal separates the two titles. Flags and textiles supply in-scene motifs.",
+      "instruction": "Keep a small subordinate cinnabar seal between the titles. Use theme-appropriate flag and object motifs, and composite supplied artwork if the exact seal impression is specified.",
+      "acceptance": "The seal remains a small accent and there is no unintended branding or lettering."
+    }
+  },
+  "theme_transfer": {
+    "locked": [
+      "Handscroll density rhythm",
+      "Apricot sky against blue-green landscape",
+      "Matte fills with fine gold linework",
+      "Paired black titles with a small central seal"
+    ],
+    "replaceable": [
+      "Port architecture and boats",
+      "Human actions",
+      "Cargo and flag ornament",
+      "Subtitle"
+    ],
+    "color_mapping": "Use blue-green water, ochre sails, and vermilion accents on flags and architecture.",
+    "material_translation": "Use thin washes, contour and structural line to distinguish water, porcelain, canvas, wood, and silk.",
+    "density_relayout": "Preserve a wide scroll and sparse top, and rearrange pier, warehouse, vessels and water below.",
+    "detail_focus": "Switch all three scene nodes, the subtitle and leading action together."
+  },
+  "data_and_encoding": null,
+  "exclusions": [
+    "Sideways or portrait orientation",
+    "Palace characters, cats or guardian lion carried over from the reference",
+    "Oversized palace blocking the main scene",
+    "Photorealism, 3D rendering or neon",
+    "Unbroken foreground cloud band",
+    "Extra large titles, misspellings or branding"
+  ],
+  "validation": {
+    "reference_guided_generation": "Three samples were generated. The source is flatter, and vessel and building perspective remains a point to check.",
+    "text_only_reproduction": "unverified",
+    "exact_seal_inscription": "Verify separately when exact artwork is supplied."
+  }
+}
