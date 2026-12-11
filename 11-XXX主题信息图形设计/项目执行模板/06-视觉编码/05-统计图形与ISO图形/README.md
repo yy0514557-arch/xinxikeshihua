@@ -8,4 +8,4 @@
 - **ISOTYPE**：指 International System of Typographic Picture Education，是一套历史形成的图符语言与信息转译方法，详见[03-ISOTYPE信息图](../../../03-ISOTYPE信息图/README.md)。
 - 二者名称相近但不是同一概念；不能因图标是象形符号或采用简化风格，就认定它属于 ISO 标准或 ISOTYPE。
 
-统计图形的字段映射、计算与图形选择参见[04-统计图形分析](../../../04-统计图形分析/README.md)。
+统计图形的字段映射、计算与图形选择参见[04-统计图形分析](../../../../04-统计图形分析/README.md)。
