@@ -1,0 +1,4 @@
+metric_id,subject,metric,value,unit,source_quantity_text,period
+G01,迁徙鸟类,个体数,3000000000,只,Three billion,图面未提供
+G02,迁徙鸟类,物种数,300,种,some 300,图面未提供
+G03,非法及不加区分的猎捕,死亡鸟类数量,图面未提供,只,hundreds of millions,每年

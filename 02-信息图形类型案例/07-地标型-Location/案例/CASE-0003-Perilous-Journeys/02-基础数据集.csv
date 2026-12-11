@@ -1,0 +1,7 @@
+species_id,common_name_en,scientific_name,size_type,size_value,size_upper,size_unit,max_migration_distance,distance_unit,conservation_status_en,reason_en
+S01,Northern bald ibis,Geronticus eremita,Wingspan,4,图面未提供,ft,1800,mi,Critically endangered,Hunting for leisure
+S02,Saker falcon,Falco cherrug,Wingspan,3.5,4,ft,2500,mi,Endangered,Hunting for leisure
+S03,Ortolan bunting,Emberiza hortulana,Length,6.3,图面未提供,in,3600,mi,Least concern,Human consumption
+S04,Red-backed shrike,Lanius collurio,Length,7,图面未提供,in,6800,mi,Least concern,Hunting for leisure
+S05,Hoopoe,Upupa epops,Length,11,图面未提供,in,3000,mi,Least concern,Human consumption
+S06,Red-breasted goose,Branta ruficollis,Length,22,图面未提供,in,3500,mi,Endangered,Hunting for leisure

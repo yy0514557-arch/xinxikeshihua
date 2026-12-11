@@ -107,3 +107,7 @@
 ### 02-CASE-0002｜中国传统文化鱼灯
 
 [O] 中央人物和建筑分别落在数块浅米色底面上。[I] 同底色区域帮助聚合场景，受遮挡处的归属仍可能模糊。 [案例分析](../../02-信息图形类型案例/02-文本型列表型-Informational-List/案例/CASE-0002-中国传统文化鱼灯/07-Gestalt分析.md)
+
+### 07-CASE-0003｜Perilous Journeys（险途）
+
+[07-CASE-0003｜Perilous Journeys（险途）](../../02-信息图形类型案例/07-地标型-Location/案例/CASE-0003-Perilous-Journeys/07-Gestalt分析.md)。A–D 点线圈把穿越区和图面细节组织成局部阅读单元。
