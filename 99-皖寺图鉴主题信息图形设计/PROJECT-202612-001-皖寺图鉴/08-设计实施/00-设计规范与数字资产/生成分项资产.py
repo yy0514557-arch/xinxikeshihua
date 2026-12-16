@@ -96,7 +96,7 @@ def rect(box,fill,outline=None,w=1):d.rectangle(box,fill=fill,outline=outline,wi
 def tok(x,y,i,z=4):
  if i==0:rect((x-z,y-z,x+z,y+z),27)
  elif i==1:rect((x-z,y-z,x+z,y+z),paper,49,2)
- else:rect((x-z,y-z,x+z,y+z),164)
+ else:rect((x-z,y-z,x+z,y+z),132)
 def ht(x,y,i,z=7):
  if i==0:d.polygon([(x,y-z-1),(x+z+1,y),(x,y+z+1),(x-z-1,y)],fill=25)
  elif i==1:d.ellipse((x-z,y-z,x+z,y+z),outline=99,width=2)
@@ -106,7 +106,7 @@ def ht(x,y,i,z=7):
 rect((69,412,635,1566),35)
 t(98,444,'01  /  市域索引',22,217,b=True)
 t(94,493,'从一市进入',41,245,True,True)
-t(99,549,'用编号找到右侧登记行。',20,209)
+t(99,549,'例：地图上的 09 → 右侧安庆市，455 条。',20,218)
 def polys(feat):
  geo=feat['geometry']
  return geo['coordinates'] if geo['type']=='MultiPolygon' else [geo['coordinates']]
@@ -116,7 +116,7 @@ def xy(p):return (113+468*(p[0]-x0)/(x1-x0),606+588*(y1-p[1])/(y1-y0))
 for feat in features:
  d.begin('city-boundary',feat['properties']['name'],'行政市界')
  for rr in polys(feat):
-  d.polygon([xy(q) for q in rr[0]],fill=99,outline=155,width=1)
+  d.polygon([xy(q) for q in rr[0]],fill=99,outline=184,width=1)
   for h in rr[1:]:d.polygon([xy(q) for q in h],fill=35)
  d.end()
 for feat in features:
@@ -139,7 +139,7 @@ d.save('01-市域索引.svg','安徽 16 市市域索引',(69,412,567,1155))
 
 # Equal-sized one-record marks, magazine-style lanes on the right.
 t(670,425,'02  /  1,335 条登记逐一排入',25,43,b=True)
-for i,(x,short,n) in enumerate([(680,'关联候选',64),(938,'同名待复核',39),(1204,'未见线索',1232)]):
+for i,(x,short,n) in enumerate([(680,'已关联候选线索',64),(938,'同名线索待复核',39),(1204,'本轮材料未见线索',1232)]):
  tok(x,497,i,6);t(x+19,484,short,19,57);t(x+19,513,f'{n:,} 条',23,32,True,True)
 rule(558,669,1530,108)
 pos=586; drawn=0
@@ -162,7 +162,7 @@ for region in order:
   pos+=h
  pos+=7
 assert drawn==1335 and pos<1535,pos
-t(673,1531,'格子在市外排布。每格等大，按初筛状态排序。',19,69)
+t(673,1531,'每格 1 条；每行最多 62 格，折行后继续读。右端为本市合计。',19,69)
 d.save('02-登记单位格.svg','1,335 条佛教场所登记单位格',(667,412,868,1155))
 
 # The historical ledger is a separate population with its own units and status language.
