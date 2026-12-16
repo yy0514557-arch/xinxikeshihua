@@ -1,0 +1,14 @@
+dataset_id,field_name,display_name,definition,data_type,unit,allowed_values,source_id,missing_rule,example
+REGISTRY,登记名称,登记名称,公开登记名称原文,文本,,非空文本,P01-SNAPSHOT,必填,广济寺
+REGISTRY,所属城市名称,所属城市,登记所在的安徽地级市,文本,,16个标准地级市名称,P01-SNAPSHOT,必填,芜湖市
+REGISTRY,登记ID,登记ID,公开登记唯一标识,文本,,19位ASCII数字,P01-SNAPSHOT,必填,1171734050239414274
+REGISTRY,地理分区,地理分区,地级市对应的代表性检索分区,枚举,,查分区对照表,GEO-CITY,必填,沿江平原
+REGISTRY-CITY,city_code,城市代码,市级统计主键,文本,,覆盖审核表城市代码,16市登记覆盖审核,必填,AH-340200
+REGISTRY-CITY,city_name,城市名称,统计对应的地级市,文本,,16个标准地级市名称,REGISTRY,必填,芜湖市
+REGISTRY-CITY,region_name,地理分区,该市对应的代表性检索分区,枚举,,查分区对照表,GEO-CITY,必填,沿江平原
+REGISTRY-CITY,registry_count,登记条数,按城市计算的唯一登记ID数,整数,条,非负整数,REGISTRY,必填,160
+REGISTRY-CITY,province_share,全省占比,全市登记条数除以全省登记总条数,小数,,0至1,REGISTRY-CITY,必填,0.119850
+REGISTRY-REGION,region_name,地理分区,分区统计主键,枚举,,查分区对照表,GEO-CITY,必填,皖北平原
+REGISTRY-REGION,city_count,城市数,分区内的唯一城市数,整数,市,非负整数,GEO-CITY,必填,5
+REGISTRY-REGION,registry_count,登记条数,按地理分区计算的唯一登记ID数,整数,条,非负整数,REGISTRY,必填,53
+REGISTRY-REGION,province_share,全省占比,分区登记条数除以全省登记总条数,小数,,0至1,REGISTRY-REGION,必填,0.039700
